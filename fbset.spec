@@ -3,10 +3,10 @@
 Summary:	Framebuffer utilities for changing video modes
 Name:		fbset
 Version:	2.1
-Release:	36
+Release:	37
 License:	GPLv2
 Group:		System/Kernel and hardware
-Url:		https://users.telenet.be/geertu/Linux/fbdev/
+Url:		http://g33rt.be/migrated/Linux/fbdev/
 Source0:	http://users.telenet.be/geertu/Linux/fbdev/%{name}-%{version}.tar.gz
 Patch0:		fbset-2.0-pre-19981028.patch
 Patch2:		fbset-2.1-mdkconf.patch
